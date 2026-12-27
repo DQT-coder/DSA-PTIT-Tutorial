@@ -5,3 +5,5 @@ build
 cmake-build-debug
 .clang-format
 CMakeList.txt
+CMakeLists.txt
+CMakeLists.txt
