@@ -1,0 +1,8 @@
+.cph
+.idea
+.vscode
+.build
+build
+cmake-build-debug
+.clang-format
+CMakeList.txt
